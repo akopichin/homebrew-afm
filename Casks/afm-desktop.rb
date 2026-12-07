@@ -1,9 +1,9 @@
 cask "afm-desktop" do
   arch arm: "arm64", intel: "x64"
 
-  version "0.5.7"
-  sha256 arm:   "f49d0a5859d8e0bc303066d8184b640267ebadd2681f693d73cfe1bd8e493ab1",
-         intel: "4b8e406f5d1098bf95a92ea757f061a6cba78721a7dceac317df2b7bbd01d3fb"
+  version "0.7.0"
+  sha256 arm:   "1c4412237b6797efcb10578e07f69c0f7c4bc317a05cb9cf219af0c5f0464ec0",
+         intel: "3157c975ab729f7411e39562c9033710c85c53bea614e5fa1dfda227e5e31285"
 
   url "https://github.com/akopichin/afm/releases/download/ds-v#{version}/afm-desktop-#{version}-darwin-#{arch}.zip"
   name "AFM Desktop"
